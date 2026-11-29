@@ -180,5 +180,12 @@
     "title": "Projects",
     "section": "OCELOT",
     "text": "OCELOT\n\noriginally made for cataloguing Magic: The Gathering cards. OCR based text recognition and editing, organized around selectable text regions.\n\nSource / GitHub"
+  },
+  {
+    "objectID": "updates/factory-cat-0-4-5/index.html",
+    "href": "updates/factory-cat-0-4-5/index.html",
+    "title": "Factory Cat 0.4.5",
+    "section": "",
+    "text": "A small playtest patch for Factory Cat. There are movement controls in the corners, Suspicion has a proper bar at the bottom, and you can tap the other scores to see what they mean. Snacks are harder to come by, so there’s more reason to poke around the factory.\nPlay Factory Cat."
   }
 ]

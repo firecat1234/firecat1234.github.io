@@ -1,0 +1,10 @@
+---
+title: "Factory Cat 0.4.5"
+description: "A small playtest patch for Factory Cat."
+date: 2026-11-29
+categories: [Factory Cat]
+---
+
+A small playtest patch for Factory Cat. There are movement controls in the corners, Suspicion has a proper bar at the bottom, and you can tap the other scores to see what they mean. Snacks are harder to come by, so there’s more reason to poke around the factory.
+
+[Play Factory Cat](https://factory-cat-game.ch3rry.chatgpt.site/).
